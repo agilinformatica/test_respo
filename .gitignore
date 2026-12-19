@@ -1,0 +1,16 @@
+# Arquivos locais, credenciais e saídas de ferramentas
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pfx
+*.p12
+*.key
+*.bak
+*.bacpac
+*.mdf
+*.ldf
